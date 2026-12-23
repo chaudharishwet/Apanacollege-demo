@@ -1,3 +1,4 @@
 # Apanacollege-demo
+
 This is my first git repository
-Author - shweta chaudhari
+Author - shweta Ashok chaudhari
